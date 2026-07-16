@@ -1,0 +1,30 @@
+{
+  "name": "pi-hitrust-verifido",
+  "version": "0.1.0",
+  "description": "Pi package containing the HiTRUST VeriFido integration skill.",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-skill",
+    "hitrust",
+    "verifido",
+    "webauthn",
+    "passkey"
+  ],
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "scripts": {
+    "pack:check": "npm pack --dry-run"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
